@@ -1,0 +1,588 @@
+/* =========================================================
+   CSS SELECTOR QUEST — màn đấu trùm
+   ========================================================= */
+
+.screen-boss {
+  --accent: #ffd75e;
+}
+
+.arena {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1180px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 12px clamp(12px, 3.4vw, 40px) 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.battle-topbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.battle-chapter {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--accent);
+  padding: 6px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 999px;
+  background: rgba(8, 12, 30, 0.55);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60vw;
+}
+
+/* ---------- Khu vực trùm ---------- */
+
+.boss-zone {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 22px);
+}
+
+.boss-sprite-wrap {
+  position: relative;
+  flex: none;
+  width: clamp(96px, 13vw, 150px);
+  height: clamp(92px, 12vw, 132px);
+  display: grid;
+  place-items: center;
+}
+
+.boss-aura {
+  position: absolute;
+  inset: 8%;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 42%, transparent), transparent 68%);
+  filter: blur(14px);
+  animation: auraPulse 3.4s ease-in-out infinite;
+}
+
+.boss-sprite {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(58px, 8.4vw, 94px);
+  line-height: 1;
+  filter: drop-shadow(0 0 20px color-mix(in srgb, var(--accent) 55%, transparent))
+          drop-shadow(0 10px 16px rgba(0, 0, 0, 0.55));
+  animation: floaty 3.6s ease-in-out infinite;
+  transition: filter 0.4s, opacity 0.6s, transform 0.6s;
+  user-select: none;
+}
+
+.boss-sprite.hurt {
+  animation: bossHurt 0.5s ease;
+  filter: drop-shadow(0 0 26px rgba(255, 70, 90, 0.9)) brightness(1.7) saturate(1.4);
+}
+
+.boss-sprite.boss-dead {
+  animation: none;
+  opacity: 0.22;
+  filter: grayscale(1) brightness(0.7);
+  transform: translateY(26px) scale(0.84);
+}
+
+.plate {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 10px 16px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: rgba(9, 13, 32, 0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+}
+
+.plate-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.plate-head h3 {
+  margin: 0;
+  font-size: clamp(14px, 1.8vw, 17px);
+  font-weight: 800;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.plate-head p {
+  margin: 1px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hp-label {
+  flex: none;
+  font-size: 12.5px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #dfe5ff;
+  letter-spacing: 0.03em;
+}
+
+.hp-bar {
+  position: relative;
+  height: 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(150, 168, 255, 0.2);
+  background: rgba(4, 7, 20, 0.92);
+  overflow: hidden;
+}
+
+.boss-bar { border-color: color-mix(in srgb, var(--accent) 30%, rgba(150, 168, 255, 0.2)); }
+
+.hp-fill {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  border-radius: inherit;
+  transition: width 0.55s cubic-bezier(0.2, 0.85, 0.25, 1);
+  overflow: hidden;
+}
+
+.hp-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), transparent 58%);
+  pointer-events: none;
+}
+
+.boss-hp {
+  background: linear-gradient(90deg, #ff8f5c, #ff2e63 70%);
+  box-shadow: 0 0 18px rgba(255, 60, 90, 0.55);
+}
+
+.player-hp {
+  background: linear-gradient(90deg, #34e0a1, #4de1ff 75%);
+  box-shadow: 0 0 18px rgba(77, 225, 255, 0.45);
+}
+
+.hp-fill.low { animation: hpLow 0.9s ease-in-out infinite; }
+
+/* ---------- Thẻ câu hỏi ---------- */
+
+.question-card {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px clamp(15px, 2.6vw, 30px) 18px;
+  border-radius: 20px;
+  border: 1px solid var(--line-strong);
+  background:
+    radial-gradient(140% 90% at 50% -20%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 55%),
+    linear-gradient(180deg, rgba(17, 22, 52, 0.93), rgba(9, 13, 32, 0.95));
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  scrollbar-gutter: stable;
+}
+
+.question-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.q-count {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.q-badge {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  color: #201603;
+  background: linear-gradient(180deg, #ffe89a, #ffd75e);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.q-prompt {
+  margin: 10px 0 12px;
+  font-size: clamp(14px, 1.7vw, 16px);
+  font-weight: 600;
+  line-height: 1.7;
+  color: #eef1ff;
+}
+
+.q-prompt code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  color: #ffe9a8;
+  background: rgba(255, 215, 94, 0.1);
+  border: 1px solid rgba(255, 215, 94, 0.25);
+  border-radius: 6px;
+  padding: 1px 6px;
+}
+
+.q-code {
+  margin: 0 0 14px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(120, 140, 255, 0.18);
+  border-left: 3px solid var(--accent);
+  background: #060a1c;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #dfe6ff;
+  overflow-x: auto;
+}
+
+.q-code code { font-family: inherit; white-space: pre; }
+
+.q-code.hidden { display: none; }
+
+.options {
+  display: grid;
+  gap: 9px;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(150, 168, 255, 0.18);
+  background: rgba(20, 26, 58, 0.75);
+  color: #e7ebff;
+  font-size: 13.5px;
+  line-height: 1.55;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+
+.option code {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  color: #ffe9a8;
+  background: rgba(255, 215, 94, 0.08);
+  border-radius: 5px;
+  padding: 0 5px;
+}
+
+.option-letter {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  border: 1px solid rgba(150, 168, 255, 0.35);
+  background: rgba(7, 11, 26, 0.8);
+  color: var(--accent);
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.option-text { padding-top: 2px; }
+
+.option:not(:disabled):hover {
+  transform: translateX(3px);
+  border-color: var(--accent);
+  background: rgba(31, 38, 82, 0.85);
+}
+
+.option:not(:disabled):active { transform: translateX(1px) scale(0.997); }
+
+.option.correct {
+  border-color: var(--green);
+  background: rgba(62, 224, 143, 0.13);
+  box-shadow: 0 0 22px rgba(62, 224, 143, 0.15);
+}
+.option.correct .option-letter {
+  background: var(--green);
+  border-color: var(--green);
+  color: #04220f;
+}
+
+.option.wrong {
+  border-color: var(--red);
+  background: rgba(255, 77, 109, 0.13);
+  animation: optionWrong 0.42s ease;
+}
+.option.wrong .option-letter {
+  background: var(--red);
+  border-color: var(--red);
+  color: #2a0410;
+}
+
+.option.dim { opacity: 0.42; }
+.option:disabled { cursor: default; }
+
+.explain {
+  display: none;
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(62, 224, 143, 0.32);
+  background: rgba(62, 224, 143, 0.08);
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #d8ffe9;
+}
+
+.explain.show {
+  display: block;
+  animation: fadeUp 0.28s ease;
+}
+
+.explain.bad {
+  border-color: rgba(255, 77, 109, 0.36);
+  background: rgba(255, 77, 109, 0.08);
+  color: #ffdce4;
+}
+
+.explain strong { color: #fff; }
+
+.question-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.combat-log {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #a9b3dd;
+}
+
+.combat-log strong { color: var(--gold); }
+
+.continue-btn {
+  flex: none;
+  padding: 10px 20px;
+  font-size: 12.5px;
+}
+
+.hidden { display: none !important; }
+
+/* ---------- Khu vực người chơi ---------- */
+
+.player-zone {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 20px);
+  padding-top: 2px;
+}
+
+.player-sprite-wrap {
+  position: relative;
+  flex: none;
+  width: clamp(66px, 8.5vw, 92px);
+  height: clamp(62px, 8vw, 86px);
+  display: grid;
+  place-items: center;
+}
+
+.player-sprite {
+  font-size: clamp(38px, 5.4vw, 58px);
+  line-height: 1;
+  filter: drop-shadow(0 0 16px rgba(77, 225, 255, 0.4)) drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));
+  animation: floaty 4.2s ease-in-out infinite reverse;
+  user-select: none;
+}
+
+.player-sprite.hurt {
+  animation: playerHurt 0.5s ease;
+  filter: drop-shadow(0 0 22px rgba(255, 60, 90, 0.85)) brightness(1.5) saturate(1.6);
+}
+
+.player-plate { padding: 9px 16px; }
+
+/* ---------- Hiệu ứng chiến đấu ---------- */
+
+.damage-floats {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.dmg {
+  position: absolute;
+  left: 50%;
+  top: 18%;
+  transform: translateX(-50%);
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+  animation: dmgFloat 1.05s ease-out forwards;
+}
+
+.dmg.boss { color: var(--gold); }
+.dmg.player { color: var(--red); }
+
+.dmg small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  font-weight: 700;
+  opacity: 0.85;
+  text-align: center;
+}
+
+.slash {
+  position: absolute;
+  z-index: 3;
+  top: 48%;
+  left: -40%;
+  width: 180%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #fff, var(--gold), transparent);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.9);
+  transform: rotate(-32deg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.slash.active { animation: slashAnim 0.38s ease-out; }
+
+.hit-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    radial-gradient(ellipse at center, transparent 42%, rgba(255, 26, 64, 0.5) 100%);
+}
+
+.hit-vignette.active { animation: vignetteFlash 0.55s ease-out; }
+
+.arena.shake { animation: arenaShake 0.42s ease; }
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 640px) {
+  .arena { padding: 10px 10px 12px; gap: 10px; }
+  .plate { padding: 8px 12px; border-radius: 13px; }
+  .plate-head { margin-bottom: 6px; }
+  .plate-head h3 { font-size: 13px; }
+  .plate-head p { display: none; }
+  .hp-label { font-size: 11px; }
+  .hp-bar { height: 11px; }
+  .question-card { padding: 13px 13px 15px; border-radius: 16px; }
+  .option { padding: 10px 11px; gap: 9px; font-size: 12.8px; }
+  .option-letter { width: 23px; height: 23px; font-size: 10.5px; }
+  .q-prompt { font-size: 13.5px; }
+  .q-code { font-size: 11.5px; padding: 10px 12px; }
+  .battle-chapter { font-size: 9px; letter-spacing: 0.18em; padding: 5px 10px; }
+  .battle-topbar .back-btn { font-size: 11px; padding: 7px 10px; }
+  .combat-log { font-size: 10.5px; }
+  .question-foot { flex-direction: column; align-items: stretch; }
+  .continue-btn { width: 100%; }
+}
+
+@media (max-height: 700px) and (min-width: 641px) {
+  .arena { gap: 9px; padding-top: 9px; }
+  .boss-sprite { font-size: clamp(50px, 7vw, 70px); }
+  .boss-sprite-wrap { height: 88px; width: 96px; }
+  .player-sprite { font-size: clamp(34px, 4.4vw, 46px); }
+  .player-sprite-wrap { height: 62px; width: 70px; }
+  .plate { padding: 8px 14px; }
+  .question-card { padding: 12px 20px 14px; }
+  .option { padding: 9px 13px; }
+}
+
+/* ---------- Keyframes chiến đấu ---------- */
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes auraPulse {
+  0%, 100% { opacity: 0.65; transform: scale(0.94); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes hpLow {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.45); }
+}
+
+@keyframes bossHurt {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  18% { transform: translate(-10px, 5px) rotate(-5deg) scale(0.94); }
+  38% { transform: translate(9px, -5px) rotate(4deg) scale(1.05); }
+  58% { transform: translate(-6px, 3px) rotate(-2deg); }
+  78% { transform: translate(4px, -2px) rotate(1deg); }
+}
+
+@keyframes playerHurt {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  20% { transform: translate(7px, -4px) rotate(5deg) scale(0.94); }
+  45% { transform: translate(-8px, 3px) rotate(-4deg) scale(1.03); }
+  70% { transform: translate(4px, -2px) rotate(2deg); }
+}
+
+@keyframes arenaShake {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-7px, 3px); }
+  40% { transform: translate(6px, -3px); }
+  60% { transform: translate(-4px, 2px); }
+  80% { transform: translate(3px, -1px); }
+}
+
+@keyframes slashAnim {
+  0% { opacity: 0; transform: rotate(-32deg) translateX(-18%); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(-32deg) translateX(18%); }
+}
+
+@keyframes dmgFloat {
+  0% { opacity: 0; transform: translate(-50%, 6px) scale(0.7); }
+  18% { opacity: 1; transform: translate(-50%, -6px) scale(1.15); }
+  100% { opacity: 0; transform: translate(-50%, -54px) scale(0.95); }
+}
+
+@keyframes vignetteFlash {
+  0% { opacity: 0; }
+  22% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes optionWrong {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-2px); }
+}

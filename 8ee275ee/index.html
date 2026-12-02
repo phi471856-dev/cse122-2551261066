@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selector Quest — Học CSS Selector qua trận chiến</title>
+  <meta name="description" content="Game học CSS Selector: 8 chương, 8 trùm. Trả lời đúng để tung đòn, sai sẽ bị phản đòn.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%94%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/battle.css">
+</head>
+<body>
+  <div class="app-shell">
+
+    <!-- ================= TRANG CHỦ ================= -->
+    <section id="screen-home" class="screen screen-home is-active" aria-label="Trang chủ">
+      <div class="bg-layer home-bg"></div>
+      <div class="bg-vignette"></div>
+      <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+      <header class="home-topbar">
+        <div class="brand"><span class="brand-rune">{ }</span><span>CSS QUEST</span></div>
+        <div class="top-actions">
+          <button class="icon-btn" id="btn-sound" type="button" title="Bật / tắt âm thanh" aria-label="Bật hoặc tắt âm thanh">🔊</button>
+          <button class="icon-btn" id="btn-reset" type="button" title="Xóa tiến trình" aria-label="Xóa tiến trình chơi">↺</button>
+        </div>
+      </header>
+
+      <div class="home-hero">
+        <p class="eyebrow">HÀNH TRÌNH CHINH PHỤC · 8 ẢI · 8 TRÙM</p>
+        <h1 class="game-title"><span>CSS</span> SELECTOR<br><em>QUEST</em></h1>
+        <p class="home-sub">Mỗi chương là một ải, mỗi ải có một trùm canh giữ kiến thức.<br>
+          Trả lời đúng — trùm mất máu. Trả lời sai — bạn bị phản đòn!</p>
+
+        <button class="btn-start" id="btn-start" type="button">
+          <span class="btn-start-glow" aria-hidden="true"></span>
+          <span class="btn-start-label">⚔ BẮT ĐẦU</span>
+        </button>
+
+        <p class="home-progress" id="home-progress">Bạn chưa bắt đầu hành trình.</p>
+      </div>
+
+      <footer class="home-footer">HỌC CSS SELECTOR · CHIẾN ĐẤU · CHINH PHỤC</footer>
+    </section>
+
+    <!-- ================= BẢN ĐỒ ================= -->
+    <section id="screen-map" class="screen screen-map" aria-label="Bản đồ ải">
+      <div class="bg-layer map-bg"></div>
+      <div class="bg-vignette"></div>
+
+      <header class="page-header">
+        <button class="back-btn" data-go="home" type="button">← Trang chủ</button>
+        <div class="page-title">
+          <h2>Bản đồ 8 Ải</h2>
+          <p id="map-progress">0 / 8 ải đã phá</p>
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" id="btn-sound-map" type="button" title="Bật / tắt âm thanh" aria-label="Bật hoặc tắt âm thanh">🔊</button>
+        </div>
+      </header>
+
+      <div class="map-scroll">
+        <div class="map-path" id="map-path"></div>
+        <div class="map-final" id="map-final"></div>
+      </div>
+    </section>
+
+    <!-- ================= BÀI HỌC ================= -->
+    <section id="screen-lesson" class="screen screen-lesson" aria-label="Bài học">
+      <div class="bg-layer lesson-bg"></div>
+
+      <header class="page-header">
+        <button class="back-btn" data-go="map" type="button">← Bản đồ</button>
+        <div class="page-title">
+          <h2 id="lesson-title">Chương</h2>
+          <p id="lesson-sub"></p>
+        </div>
+        <button class="mini-boss-btn" id="btn-boss-quick" type="button">⚔ Đấu trùm</button>
+      </header>
+
+      <div class="lesson-scroll">
+        <div class="lesson-body" id="lesson-body"></div>
+        <div class="boss-cta" id="boss-cta"></div>
+      </div>
+    </section>
+
+    <!-- ================= ĐẤU BOSS ================= -->
+    <section id="screen-boss" class="screen screen-boss" aria-label="Trận đấu với trùm">
+      <div class="bg-layer arena-bg"></div>
+      <div class="bg-vignette"></div>
+
+      <div class="arena" id="arena">
+        <header class="battle-topbar">
+          <button class="back-btn" id="btn-leave-battle" type="button">← Rời trận</button>
+          <div class="battle-chapter" id="battle-chapter">ẢI 01</div>
+          <button class="icon-btn" id="btn-sound-battle" type="button" title="Bật / tắt âm thanh" aria-label="Bật hoặc tắt âm thanh">🔊</button>
+        </header>
+
+        <div class="boss-zone">
+          <div class="boss-sprite-wrap">
+            <div class="boss-aura" aria-hidden="true"></div>
+            <div class="boss-sprite" id="boss-sprite" aria-hidden="true">🗿</div>
+            <div class="slash" id="slash" aria-hidden="true"></div>
+            <div class="damage-floats" id="boss-floaters" aria-hidden="true"></div>
+          </div>
+          <div class="plate boss-plate">
+            <div class="plate-head">
+              <div>
+                <h3 id="boss-name">Trùm ải</h3>
+                <p id="boss-title">Kẻ canh giữ kiến thức</p>
+              </div>
+              <div class="hp-label" id="boss-hp-label">100 / 100</div>
+            </div>
+            <div class="hp-bar boss-bar"><div class="hp-fill boss-hp" id="boss-hp-bar"></div></div>
+          </div>
+        </div>
+
+        <main class="question-card" id="question-card">
+          <div class="question-head">
+            <span class="q-count" id="q-count">Câu 1 / 6</span>
+            <span class="q-badge" id="q-badge">THỬ THÁCH</span>
+          </div>
+          <p class="q-prompt" id="q-prompt"></p>
+          <pre class="q-code" id="q-code-wrap"><code id="q-code"></code></pre>
+          <div class="options" id="q-options"></div>
+          <div class="explain" id="q-explain" aria-live="polite"></div>
+          <div class="question-foot">
+            <span class="combat-log" id="combat-log">Chọn đáp án để tấn công!</span>
+            <button class="btn btn-primary continue-btn hidden" id="btn-next-q" type="button">Tiếp tục ➜</button>
+          </div>
+        </main>
+
+        <div class="player-zone">
+          <div class="player-sprite-wrap">
+            <div class="player-sprite" id="player-sprite" aria-hidden="true">🧙</div>
+            <div class="damage-floats" id="player-floaters" aria-hidden="true"></div>
+          </div>
+          <div class="plate player-plate">
+            <div class="plate-head">
+              <div>
+                <h3>Bạn — Pháp Sư Selector</h3>
+                <p id="player-sub">Sẵn sàng niệm chú</p>
+              </div>
+              <div class="hp-label" id="player-hp-label">120 / 120</div>
+            </div>
+            <div class="hp-bar player-bar"><div class="hp-fill player-hp" id="player-hp-bar"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hit-vignette" id="hit-vignette" aria-hidden="true"></div>
+    </section>
+  </div>
+
+  <div id="modal-root" class="modal-root"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/chapters/ch1.js"></script>
+  <script src="js/chapters/ch2.js"></script>
+  <script src="js/chapters/ch3.js"></script>
+  <script src="js/chapters/ch4.js"></script>
+  <script src="js/chapters/ch5.js"></script>
+  <script src="js/chapters/ch6.js"></script>
+  <script src="js/chapters/ch7.js"></script>
+  <script src="js/chapters/ch8.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
