@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.khung-trang {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề công ty */
+h1 {
+    color: #C2185B;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+
+/* Lưới 2 cột */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.cot-trai img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Nhãn tiêu đề mục */
+.nhan-muc {
+    background-color: #FFC0CB;
+    color: #000000;
+    font-weight: bold;
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 16px;
+    margin: 0 0 10px;
+}
+
+.cot-phai .nhan-muc:not(:first-child) {
+    margin-top: 16px;
+}
+
+/* Danh sách mục 1 */
+.ds-vuong {
+    line-height: 1.9;
+    list-style-type: square;
+    margin: 0;
+    padding-left: 24px;
+}
+
+/* Danh sách mục 2 */
+.ds-tron {
+    line-height: 1.9;
+    list-style-type: circle;
+    margin: 0;
+    padding-left: 24px;
+}
+
+/* Chân trang bản quyền */
+footer {
+    margin-top: 24px;
+    text-align: center;
+}
+
+footer a {
+    color: #0000FF;
+    text-decoration: underline;
+    font-size: 15px;
+}
