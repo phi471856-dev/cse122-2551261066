@@ -24,5 +24,5 @@ ex01-project/
 2. Mở `ex01/index.html` bằng trình duyệt; hoặc nhấn chuột phải vào tệp và chọn **Open with Live Server** nếu đã cài tiện ích Live Server.
 
 ## Tác giả
-- Họ và tên: [Điền họ tên của bạn]
+- Họ và tên: Nguyễn Tuấn Phi
 - Bài tập: ex01
