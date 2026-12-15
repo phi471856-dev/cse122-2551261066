@@ -18,7 +18,7 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-<img width="662" height="692" alt="image" src="https://github.com/user-attachments/assets/0a026df2-2b3d-4865-9328-6aea7c8760c0" />
+![Uploading image.png…]()
 
 ## Cấu trúc
 
