@@ -18,7 +18,7 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Giao diện trang CV](images/screenshot.png)
+<img width="1917" height="903" alt="image" src="https://github.com/user-attachments/assets/009bc148-1f6b-46a0-90c6-e60ae8b1fc0f" />
 
 ## Cấu trúc
 
@@ -60,6 +60,6 @@ Dự án không cần cài đặt hay build.
 
 ## Tác giả
 
-**phi471856-dev**
+**Nguyễn Tuấn Phi**
 
 - Email: phi471856@gmail.com
