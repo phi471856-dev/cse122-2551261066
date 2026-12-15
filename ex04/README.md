@@ -20,7 +20,7 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Ảnh chụp minh họa](images/screenshot.png)
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/0a2223e4-7d95-4924-be40-e6c1e9c9c95a" />
 
 ## Cấu trúc
 
