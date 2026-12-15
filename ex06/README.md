@@ -1,4 +1,5 @@
 # Bài tập 06 – Các món ngon Hà Nội
+**Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex06/](https://phi471856-dev.github.io/cse122-2551261066/ex06/)
 
 ## Giới thiệu
 
@@ -16,7 +17,7 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Giao diện trang Các món ngon Hà Nội](images/screenshot.png)
+<img width="1917" height="710" alt="image" src="https://github.com/user-attachments/assets/c2d713a7-c0e8-48db-95c3-aa782bc7df1c" />
 
 ## Cấu trúc
 
