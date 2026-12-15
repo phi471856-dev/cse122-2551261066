@@ -1,46 +1,65 @@
-# Bài tập 01 - Trình bày bài thơ BỐN MÙA
+# Bài tập 02 – Banner giới thiệu Vạn Lý Trường Thành
 
-## Mô tả
+## Giới thiệu
 
-Dự án bài tập thực hành HTML và CSS trình bày trang web hiển thị bài thơ **BỐN MÙA** với bố cục căn giữa, tiêu đề in hoa nổi bật trên nền hồng nhạt, các khổ thơ được phân tách bằng đường kẻ ngang và phối màu xanh dương / đỏ xen kẽ.
+Trang web một trang giới thiệu **Vạn Lý Trường Thành** dưới dạng banner, xây dựng bằng **HTML5** và **CSS3** thuần (không dùng framework hay thư viện ngoài). Giao diện gồm:
 
-### Cấu trúc thư mục
+- **Banner:** khung rộng 820px, nền gradient vàng đồng, chữ trắng, bo góc và đổ bóng.
+- **Nội dung:** tiêu đề căn giữa có đổ bóng chữ, các đoạn văn căn đều hai bên, ảnh minh họa nổi bên phải để chữ bao quanh.
+
+Công nghệ và kỹ thuật sử dụng:
+
+- HTML5 với bố cục banner một khối
+- `linear-gradient` tạo nền chuyển màu
+- `float: right` để ảnh nổi và chữ chảy bao quanh
+- `text-shadow`, `box-shadow`, `border-radius` để tạo giao diện thẻ hiện đại
+- `text-align: justify` căn đều văn bản
+
+## Ảnh chụp minh họa
+
+![Giao diện banner Vạn Lý Trường Thành](images/screenshot.png)
+
+## Cấu trúc
 
 ```text
 .
-├── .gitignore
-├── package.json
-├── README.md
-└── ex01/
-    ├── index.html
-    └── css/
-        └── style.css
+├── index.html          # Nội dung trang banner
+├── css/
+│   └── style.css       # Định dạng giao diện
+├── images/
+│   ├── greatwall.jpg   # Ảnh nổi trong bài viết
+│   └── screenshot.png  # Ảnh chụp minh họa
+└── README.md           # Tài liệu mô tả bài tập
 ```
 
-## Hướng dẫn cài đặt
+## Cách chạy
 
-1. Clone repository về máy:
+Dự án không cần cài đặt hay build.
 
-```bash
-git clone <repository-url>
-cd ex01
-```
+**Cách 1: Mở trực tiếp**
 
-2. Đảm bảo trình duyệt web hiện đại đã được cài đặt (Chrome, Edge, Firefox, Safari). Không cần cài đặt thêm thư viện bên ngoài.
+1. Tải hoặc clone repository về máy:
 
-*(Tuỳ chọn)* Nếu muốn chạy qua local server bằng Node.js, hãy đảm bảo đã cài đặt Node.js (phiên bản 18 trở lên).
+   ```bash
+   git clone <đường-dẫn-repository>
+   ```
 
-## Hướng dẫn sử dụng
+2. Mở file `index.html` bằng trình duyệt (Chrome, Edge, Firefox...).
 
-- **Cách 1 (Mở trực tiếp):** Mở tệp `ex01/index.html` trực tiếp bằng trình duyệt web.
-- **Cách 2 (Dùng VS Code Live Server):** Chuột phải vào `ex01/index.html` và chọn **Open with Live Server**.
-- **Cách 3 (Dùng npm script):** Chạy lệnh sau trong thư mục gốc của dự án:
+**Cách 2: Dùng Live Server (VS Code)**
 
-```bash
-npm start
-```
+1. Cài extension **Live Server**.
+2. Chuột phải vào `index.html` → **Open with Live Server**.
+
+## Tùy chỉnh
+
+- Sửa nội dung giới thiệu trực tiếp trong `index.html`.
+- Đổi màu nền banner: thay `#C9A227` và `#A8861B` trong `linear-gradient` của `.banner` ở `css/style.css`.
+- Đổi kích thước hoặc vị trí ảnh: chỉnh `width` và `float` của `.anh-noi` (đổi `right` thành `left` để ảnh nổi bên trái).
+- Thay ảnh: đặt ảnh mới vào `images/` và cập nhật thuộc tính `src` của thẻ `<img>`.
 
 ## Tác giả
 
-- **Tên:** phi471856-dev
-- **Email:** phi471856@gmail.com
+**phi471856-dev**
+
+- Email: phi471856@gmail.com
