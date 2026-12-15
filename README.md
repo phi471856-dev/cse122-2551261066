@@ -223,7 +223,7 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Ảnh chụp minh họa](images/screenshot.png)
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/bf1cd1ab-cd12-4706-89d1-c324ceef9439" />
 
 ## Cấu trúc
 
