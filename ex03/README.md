@@ -62,6 +62,6 @@ Dự án không cần cài đặt hay build.
 
 ## Tác giả
 
-**phi471856-dev**
+**Nguyễn Tuấn Phi**
 
 - Email: phi471856@gmail.com
