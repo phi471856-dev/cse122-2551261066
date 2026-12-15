@@ -17,7 +17,7 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Giao diện banner Vạn Lý Trường Thành](images/screenshot.png)
+<img width="1042" height="557" alt="image" src="https://github.com/user-attachments/assets/be2f4b3f-514b-4171-b8a5-999d3be6cc8d" />
 
 ## Cấu trúc
 
@@ -60,6 +60,6 @@ Dự án không cần cài đặt hay build.
 
 ## Tác giả
 
-**phi471856-dev**
+**Nguyễn Tuấn Phi**
 
 - Email: phi471856@gmail.com
