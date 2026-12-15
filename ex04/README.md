@@ -1,6 +1,6 @@
 # Bài tập 04 – Trang giới thiệu thành phố Đà Nẵng
 
-**Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex04/]
+**Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex04/](https://phi471856-dev.github.io/cse122-2551261066/ex04/)
 ## Giới thiệu
 
 Trang web một trang giới thiệu **Đà Nẵng – Thành phố đáng sống**, xây dựng bằng **HTML5** và **CSS3** thuần (không dùng framework hay thư viện ngoài). Giao diện gồm:
