@@ -17,7 +17,8 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Giao diện bài viết Vịnh Hạ Long](images/screenshot.png)
+<img width="1296" height="881" alt="image" src="https://github.com/user-attachments/assets/9a910b73-2e41-4754-8b6e-61c6a7b1fd64" />
+
 
 ## Cấu trúc
 
