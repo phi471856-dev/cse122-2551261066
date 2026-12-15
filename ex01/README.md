@@ -17,9 +17,7 @@ Công nghệ và kỹ thuật sử dụng:
 - `text-transform`, `border`, `hr` tuỳ biến để tạo điểm nhấn
 
 ## Ảnh chụp minh họa
-![alt text](image-1.png)
-
-![Giao diện bài thơ Bốn mùa](images/screenshot.png)
+<img width="930" height="622" alt="image" src="https://github.com/user-attachments/assets/eb9fb6fd-8c7f-4741-9e8f-b991460e7a8c" />
 
 ## Cấu trúc
 
