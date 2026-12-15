@@ -1,4 +1,4 @@
-<img width="1917" height="931" alt="image" src="https://github.com/user-attachments/assets/12887995-d290-4931-a1d6-84e21a55bda6" /># Bài tập 01 – Bài thơ BỐN MÙA
+
 
 **Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex01/](https://phi471856-dev.github.io/cse122-2551261066/ex01/)
 
@@ -19,6 +19,7 @@ Công nghệ và kỹ thuật sử dụng:
 ## Ảnh chụp minh họa
 
 ![Giao diện bài thơ Bốn mùa](images/screenshot.png)
+<img width="1917" height="931" alt="image" src="https://github.com/user-attachments/assets/12887995-d290-4931-a1d6-84e21a55bda6" /># Bài tập 01 – Bài thơ BỐN MÙA>
               
 
 ## Cấu trúc
