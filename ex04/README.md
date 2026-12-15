@@ -1,34 +1,37 @@
 # Bài tập 04 – Trang giới thiệu thành phố Đà Nẵng
 
-**Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex04/](https://phi471856-dev.github.io/cse122-2551261066/ex04/)
+**Demo:** <https://phi471856-dev.github.io/cse122-2551261066/ex04/>
+
 ## Giới thiệu
 
-Trang web một trang giới thiệu **Đà Nẵng – Thành phố đáng sống**, xây dựng bằng **HTML5** và **CSS3** thuần (không dùng framework hay thư viện ngoài). Giao diện gồm:
+Trang web một trang giới thiệu về **Đà Nẵng – Thành phố đáng sống**, xây dựng bằng **HTML5** và **CSS3** thuần (không dùng framework hay thư viện ngoài). Giao diện gồm:
 
-- **Tiêu đề:** tên thành phố in hoa, căn giữa, kèm dòng phụ "Thành phố đáng sống".
-- **Ảnh banner:** ảnh toàn cảnh thành phố về đêm, bo góc.
-- **Nội dung:** hai đoạn giới thiệu có chữ cái đầu to màu đỏ, xen giữa là dải chú thích nền xanh căn phải.
+* **Tiêu đề chính:** Thiết kế 2 dòng chữ in hoa màu xanh da trời đậm (`#1565C0`), căn giữa.
+* **Ảnh banner ngang:** Hiển thị toàn cảnh thành phố Đà Nẵng về đêm, bo góc `8px` và giới hạn chiều cao `280px`.
+* **Thanh tiêu đề phụ:** Dải băng ngang nền xanh `#1565C0`, chữ trắng, căn lề phải.
+* **Nội dung bài viết:** Hai đoạn văn mô tả cảnh đẹp và ẩm thực Đà Nẵng, làm nổi bật các địa danh bằng thẻ `<strong>` kết hợp hiệu ứng chữ cái đầu rơi (Drop Cap) màu đỏ (`#C62828`).
 
 Công nghệ và kỹ thuật sử dụng:
 
-- HTML5 với các thẻ `h1`, `span`, `strong`, `img`
-- Pseudo-element `::first-letter` kết hợp `float: left` tạo chữ cái đầu đoạn (drop cap)
-- `text-transform: uppercase` và `display: block` cho tiêu đề chính / phụ
-- `object-fit: cover`, `border-radius` cho ảnh banner
+* HTML5 với các thẻ ngữ nghĩa (`main`, `h1`, `h2`, `p`, `strong`)
+* Kết hợp `<h1>` và `<span>` (`display: block`) để tạo tiêu đề 2 dòng phân cấp kích thước
+* Thuộc tính `object-fit: cover` giúp ảnh banner không bị méo tỷ lệ
+* Pseudo-element `p::first-letter` kết hợp `float: left` để tạo hiệu ứng Drop Cap
+* Căn chỉnh bố cục và khoảng cách chuẩn xác bằng Box Model (`margin`, `padding`, `border-radius`)
 
 ## Ảnh chụp minh họa
 
-![Giao diện trang giới thiệu Đà Nẵng](images/screenshot.png)
+![Giao diện trang giới thiệu thành phố Đà Nẵng](images/screenshot.png)
 
 ## Cấu trúc
 
 ```text
 .
-├── index.html          # Nội dung trang giới thiệu
+├── index.html          # Nội dung trang giới thiệu Đà Nẵng
 ├── css/
 │   └── style.css       # Định dạng giao diện
 ├── images/
-│   ├── danang.jpg      # Ảnh banner thành phố
+│   ├── da-nang.jpg     # Ảnh banner toàn cảnh Đà Nẵng
 │   └── screenshot.png  # Ảnh chụp minh họa
 └── README.md           # Tài liệu mô tả bài tập
 ```
@@ -54,13 +57,15 @@ Dự án không cần cài đặt hay build.
 
 ## Tùy chỉnh
 
-- Sửa nội dung giới thiệu trực tiếp trong `index.html`.
-- Đổi màu chủ đạo: thay `#1565C0` (tiêu đề, dải chú thích) và `#C62828` (chữ cái đầu đoạn) trong `css/style.css`.
-- Đổi kích thước chữ cái đầu đoạn: chỉnh `font-size` ở quy tắc `::first-letter` (mặc định `3rem`).
-- Thay ảnh banner: đặt ảnh mới vào `images/` và cập nhật thuộc tính `src` của `<img class="anh-banner">`.
+* Sửa nội dung bài viết hoặc thay đổi đường dẫn ảnh banner trực tiếp trong `index.html`.
+* Đổi bảng màu và thông số hiển thị trong `css/style.css`:
+  * Màu tiêu đề chính & nền thanh tiêu đề phụ: `#1565C0`
+  * Màu chữ cái đầu đoạn (Drop Cap): `#C62828`
+  * Chiều cao tối đa của ảnh banner (`.anh-banner`): `max-height: 280px`
+  * Độ rộng khung chứa bài viết (`.container`): `max-width: 720px`
 
 ## Tác giả
 
 **phi471856-dev**
 
-- Email: phi471856@gmail.com
+* Email: phi471856@gmail.com
