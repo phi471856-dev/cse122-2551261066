@@ -18,7 +18,8 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Giao diện trang Công ty Hoa tươi Nhân Ái](images/screenshot.png)
+<img width="1240" height="370" alt="image" src="https://github.com/user-attachments/assets/3d7c9411-f305-4210-98a9-7c5d42b87043" />
+
 
 ## Cấu trúc
 
@@ -62,6 +63,6 @@ Dự án không cần cài đặt hay build.
 
 ## Tác giả
 
-**phi471856-dev**
+**Nguyễn Tuấn Phi**
 
 - Email: phi471856@gmail.com
