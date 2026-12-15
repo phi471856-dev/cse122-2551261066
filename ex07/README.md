@@ -1,4 +1,5 @@
 # Bài tập 07 – Chương trình khuyến mãi dầu gội Double Rich
+**Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex07/](https://phi471856-dev.github.io/cse122-2551261066/ex07/)
 
 ## Giới thiệu
 
@@ -16,7 +17,7 @@ Công nghệ và kỹ thuật sử dụng:
 
 ## Ảnh chụp minh họa
 
-![Giao diện trang khuyến mãi Double Rich](images/screenshot.png)
+<img width="842" height="552" alt="image" src="https://github.com/user-attachments/assets/34bbb76b-82ef-4b0a-aabe-4dcf3ba4b512" />
 
 ## Cấu trúc
 
@@ -59,6 +60,6 @@ Dự án không cần cài đặt hay build.
 
 ## Tác giả
 
-**phi471856-dev**
+**Nguyễn Tuấn Phi**
 
 - Email: phi471856@gmail.com
