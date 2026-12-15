@@ -68,6 +68,8 @@ Dự án không cần cài đặt hay build.
 
 - Email: phi471856@gmail.com
 # Bài tập 02 – Banner giới thiệu Vạn Lý Trường Thành
+**Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex01/](https://phi471856-dev.github.io/cse122-2551261066/ex02/)
+
 
 ## Giới thiệu
 
@@ -133,7 +135,7 @@ Dự án không cần cài đặt hay build.
 
 - Email: phi471856@gmail.com
 # Bài tập 03 – Vịnh Hạ Long, Kỳ quan thiên nhiên thế giới
-
+**Demo:** [https://phi471856-dev.github.io/cse122-2551261066/ex01/](https://phi471856-dev.github.io/cse122-2551261066/ex03/)
 ## Giới thiệu
 
 Trang bài viết một trang giới thiệu **Vịnh Hạ Long**, xây dựng bằng **HTML5** và **CSS3** thuần (không dùng framework hay thư viện ngoài). Giao diện gồm:
