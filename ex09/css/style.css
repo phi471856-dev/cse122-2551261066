@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f8;
+  margin: 0;
+}
+
+/* Khung thẻ CV */
+.the-cv {
+  width: 860px;
+  margin: 30px auto;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+  background: #FFFFFF;
+  box-shadow: 0 6px 24px rgba(21, 101, 192, 0.15);
+}
+
+/* Cột thông tin trái */
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  padding: 30px 24px;
+  text-align: center;
+}
+
+/* Avatar chữ tròn */
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  background: #FFFFFF;
+  color: #1565C0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.cot-trai h1 {
+  font-size: 20px;
+  margin: 0 0 4px;
+}
+
+.chuc-danh {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Danh sách liên hệ: bỏ chấm, căn trái, chữ nhỏ */
+.lien-he {
+  list-style: none;
+  padding-left: 0;
+  margin: 30px 0 0;
+  text-align: left;
+  font-size: 13px;
+}
+
+.lien-he li {
+  margin-bottom: 10px;
+}
+
+/* Cột phải */
+.cot-phai {
+  background: #FFFFFF;
+  padding: 24px 32px;
+}
+
+/* Tiêu đề mục cột phải */
+.cot-phai h3 {
+  color: #1565C0;
+  font-size: 16px;
+  border-bottom: 2px solid #e3ebf5;
+  padding-bottom: 6px;
+  margin: 18px 0 10px;
+}
+
+.cot-phai h3:first-child {
+  margin-top: 0;
+}
+
+.cot-phai p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Thẻ kỹ năng dạng viên thuốc */
+.ky-nang {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.ky-nang li {
+  display: inline-block;
+  background: #e3ebf5;
+  color: #1565C0;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  margin-right: 8px;
+}
+
+/* Liên kết */
+.lien-ket a {
+  color: #1565C0;
+}
