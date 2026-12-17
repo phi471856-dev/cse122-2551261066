@@ -2,7 +2,7 @@
 
 **Sinh viên:** Nguyễn Tuấn Phi – MSSV 2551261066
 
-Kho mã nguồn gồm các bài tập môn CSE122 (`ex02` – `ex09`), xây dựng bằng **HTML5** và **CSS3** thuần. **Bấm vào tên thư mục** (`ex02`, `ex03`, ...) ở cột **Thư mục** để chuyển tới đúng thư mục của bài đó (xem mã nguồn và `README.md` riêng của từng bài).
+Kho mã nguồn gồm các bài tập môn CSE122 (`ex02` – `ex10`), xây dựng bằng **HTML5** và **CSS3** thuần. **Bấm vào tên thư mục** (`ex02`, `ex03`, ...) ở cột **Thư mục** để chuyển tới đúng thư mục của bài đó (xem mã nguồn và `README.md` riêng của từng bài).
 
 ## Danh sách bài tập
 
@@ -16,6 +16,7 @@ Kho mã nguồn gồm các bài tập môn CSE122 (`ex02` – `ex09`), xây dự
 | 07 | **Khuyến mãi dầu gội Double Rich**<br>Trang chương trình khuyến mãi gồm thanh tiêu đề đỏ và hai khối nội dung ngăn bằng vạch dọc. | [ex07](./ex07/) |
 | 08 | **Trang tin “Ai? Cái gì? Ở đâu? …”**<br>Trang tin có menu chuyên mục bên trái, các bài viết kèm ảnh bên phải, bấm menu để cuộn mượt đến từng mục. | [ex08](./ex08/) |
 | 09 | **Hồ sơ cá nhân trực tuyến (CV Online)**<br>Trang CV hai cột: thông tin liên hệ bên trái, giới thiệu, kỹ năng, học vấn và liên kết bên phải. | [ex09](./ex09/) |
+| 10 | **Trang biểu mẫu liên hệ khách hàng (HTML5 Form)**<br>Biểu mẫu “Liên hệ với chúng tôi” gồm ô nhập, danh sách chọn, hộp kiểm và hai nút gửi, nhập lại. | [ex10](./ex10/) |
 
 ## Bên trong mỗi thư mục bài
 
