@@ -2,9 +2,22 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ứng dụng in lịch tờ</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <main class="app">
+    <section class="calendar-card" aria-label="Lịch tờ">
+      <div class="controls">
+        <label for="dateInput">Chọn ngày</label>
+        <input type="date" id="dateInput">
+        <button type="button" id="todayBtn">Hôm nay</button>
+      </div>
+      <p id="errorMsg" class="error-msg" role="alert"></p>
+      <div id="calendarView" class="calendar-view"></div>
+    </section>
+  </main>
+  <script src="app.js" defer></script>
 </body>
 </html>
