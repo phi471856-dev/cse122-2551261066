@@ -13,5 +13,20 @@ const wonders = [
     name: 'Thác Bản Giốc',
     img: 'images/3-thac-ban-gioc.jpg',
     desc: 'Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.'
+  },
+  {
+    name: 'Fansipan',
+    img: 'images/4-fansipan.jpg',
+    desc: '“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.'
+  },
+  {
+    name: 'Đồng bằng sông Cửu Long',
+    img: 'images/5-mekong.jpg',
+    desc: 'Vựa lúa, miệt vườn sông nước trù phú miền Nam.'
+  },
+  {
+    name: 'Động Phong Nha',
+    img: 'images/6-phong-nha.jpg',
+    desc: 'Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.'
   }
 ];
