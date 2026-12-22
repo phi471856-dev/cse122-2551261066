@@ -57,3 +57,11 @@ function taoTheKyQuan(item, index) {
   article.append(img, body);
   return article;
 }
+
+function hienThiKyQuan() {
+  wonders.forEach((item, index) => {
+    grid.appendChild(taoTheKyQuan(item, index));
+  });
+}
+
+hienThiKyQuan();
