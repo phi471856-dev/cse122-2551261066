@@ -8,3 +8,4 @@ function capNhat() {
   datAnhNeuDoi(els.h1, h1); datAnhNeuDoi(els.h2, h2); datAnhNeuDoi(els.m1, m1); datAnhNeuDoi(els.m2, m2); datAnhNeuDoi(els.s1, s1); datAnhNeuDoi(els.s2, s2);
   if (els.chao) els.chao.textContent = layLoiChao(gio);
 }
+capNhat(); setInterval(capNhat, 1000);
