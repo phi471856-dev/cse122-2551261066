@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+body{font-family:Georgia,serif;line-height:1.8}
+main{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:start;max-width:920px;margin:20px auto}
+img{width:100%;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+h1{margin:0 0 10px;color:#C9A227;font-size:28px;text-shadow:1px 1px 0 #fff,3px 3px 5px rgba(0,0,0,.25)}
+.box{border:2px dashed #E07B00;border-radius:8px;padding:4px 20px;text-align:justify}
+strong{color:#c62828}
+@media(max-width:700px){main{grid-template-columns:1fr}}
