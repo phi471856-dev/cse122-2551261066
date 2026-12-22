@@ -30,3 +30,5 @@ const wonders = [
     desc: 'Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.'
   }
 ];
+
+const grid = document.querySelector('#wonder-grid');
