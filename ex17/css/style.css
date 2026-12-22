@@ -50,3 +50,25 @@ body {
 .truong input:focus { border-color: #fb923c; }
 
 .tb { min-height: 20px; margin-top: 5px; font-size: 13px; }
+
+.truong input.loi { border-color: #dc2626; background: #fef2f2; }
+.truong input.ok { border-color: #16a34a; background: #ffffff; }
+
+.tb.loi { color: #dc2626; }
+.tb.ok { color: #16a34a; }
+
+.nut-dk {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #ea580c;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nut-dk:hover { background: #c2410c; }
