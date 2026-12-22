@@ -19,6 +19,7 @@ Kho mã nguồn gồm các bài tập môn CSE122 (`ex02` – `ex12`), xây dự
 | 10 | **Trang biểu mẫu liên hệ khách hàng (HTML5 Form)**<br>Biểu mẫu “Liên hệ với chúng tôi” gồm ô nhập, danh sách chọn, hộp kiểm và hai nút gửi, nhập lại. | [ex10](./ex10/) 
 | 11 | **Bộ sưu tập danh lam thắng cảnh Việt Nam**<br>Trang web giới thiệu 6 địa danh nổi tiếng của Việt Nam kèm ảnh minh họa và bố cục responsive. | [ex11](./ex11/) |
 | 12 | **Ứng dụng in lịch tờ theo Ngày – Tháng – Năm**<br>Trang web hiển thị tờ lịch theo Ngày, Tháng, Năm với ảnh nền lặp lại, lời chào theo buổi và form kiểm tra ngày hợp lệ. | [ex12](./ex12/) |
+| 13 | **Đồng hồ số điện tử thời gian thực (`setInterval`)**<br>Trang web hiển thị đồng hồ LED 7 thanh (`hh:mm:ss`) bằng ảnh GIF trên nền đen `#000000` kèm lời chào theo giờ hệ thống. | [ex13](./ex13/) |
 ## Bên trong mỗi thư mục bài
 
 ```text
