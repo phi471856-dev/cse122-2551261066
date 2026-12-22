@@ -32,3 +32,28 @@ const wonders = [
 ];
 
 const grid = document.querySelector('#wonder-grid');
+
+function taoTheKyQuan(item, index) {
+  const article = document.createElement('article');
+  article.className = 'card';
+
+  const img = document.createElement('img');
+  img.src = item.img;
+  img.alt = item.name;
+  img.loading = 'lazy';
+
+  const body = document.createElement('div');
+  body.className = 'card-body';
+
+  const title = document.createElement('h2');
+  title.className = 'card-title';
+  title.textContent = `${index + 1}. ${item.name}`;
+
+  const desc = document.createElement('p');
+  desc.className = 'card-desc';
+  desc.textContent = item.desc;
+
+  body.append(title, desc);
+  article.append(img, body);
+  return article;
+}
