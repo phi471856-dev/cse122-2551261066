@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiệu ứng ảnh</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="frame"><img id="photo" class="gray" src="images/hoahong.gif" alt="Hoa hồng"><p>Special For You</p></div>
+<div class="buttons"><button data-fx="gray" class="active">Gray</button><button data-fx="xray">Xray</button><button data-fx="invert">Invert</button><button data-fx="fliph">Flip H</button><button data-fx="flipv">FlipV</button><button data-fx="glow">Glow</button><button data-fx="shadow">Shadow</button><button data-fx="bold">Bold Shadow</button><button data-fx="drop">DropShadow</button><button data-fx="blur">Blur</button><button data-fx="wave">Wave</button><button data-fx="mask">Mask</button><button data-fx="alpha">Alpha</button></div>
+<svg width="0" height="0"><filter id="song"><feTurbulence baseFrequency="0.01 0.08" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="18"/></filter></svg>
+<script src="js/script.js"></script>
+</body>
+</html>
