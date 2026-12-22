@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{background:#0b0f12;text-align:center;font-family:Arial,sans-serif;padding:20px}
+.frame{max-width:380px;margin:auto;padding:20px;background:#1c2226;border-radius:12px;color:#fff}
+img{max-width:100%;transition:.4s}
+p{font-style:italic;font-size:24px;background:linear-gradient(90deg,#f9e79f,#c9a227,#fff3b0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:640px;margin:20px auto}
+button{padding:8px 14px;border:1px solid #333d45;border-radius:6px;background:#1c2226;color:#fff;cursor:pointer}
+button.active{background:#0d6efd}
+.gray{filter:grayscale(1)}.xray{filter:grayscale(1) invert(1) contrast(1.5)}.invert{filter:invert(1)}
+.fliph{transform:scaleX(-1)}.flipv{transform:scaleY(-1)}.glow{filter:drop-shadow(0 0 14px gold)}
+.shadow{filter:drop-shadow(5px 5px 5px #000)}.bold{filter:drop-shadow(8px 8px 0 #000)}
+.drop{filter:drop-shadow(12px 12px 4px #888)}.blur{filter:blur(4px)}.wave{filter:url(#song)}
+.mask{-webkit-mask-image:radial-gradient(circle,#000 40%,transparent 70%);mask-image:radial-gradient(circle,#000 40%,transparent 70%)}
+.alpha{filter:opacity(.4)}
