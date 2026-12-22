@@ -26,3 +26,27 @@ body {
 
 .the-dk h1 { margin: 0; font-size: 26px; color: #9a3412; }
 .phu { margin: 6px 0 22px; font-size: 14px; color: #78716c; }
+
+.truong { margin-bottom: 16px; }
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.truong input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.truong input:focus { border-color: #fb923c; }
+
+.tb { min-height: 20px; margin-top: 5px; font-size: 13px; }
