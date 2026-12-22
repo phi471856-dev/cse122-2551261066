@@ -16,9 +16,8 @@ Kho mã nguồn gồm các bài tập môn CSE122 (`ex02` – `ex12`), xây dự
 | 07 | **Khuyến mãi dầu gội Double Rich**<br>Trang chương trình khuyến mãi gồm thanh tiêu đề đỏ và hai khối nội dung ngăn bằng vạch dọc. | [ex07](./ex07/) |
 | 08 | **Trang tin “Ai? Cái gì? Ở đâu? …”**<br>Trang tin có menu chuyên mục bên trái, các bài viết kèm ảnh bên phải, bấm menu để cuộn mượt đến từng mục. | [ex08](./ex08/) |
 | 09 | **Hồ sơ cá nhân trực tuyến (CV Online)**<br>Trang CV hai cột: thông tin liên hệ bên trái, giới thiệu, kỹ năng, học vấn và liên kết bên phải. | [ex09](./ex09/) |
-| 10 | **Trang biểu mẫu liên hệ khách hàng (HTML5 Form)**<br>Biểu mẫu “Liên hệ với chúng tôi” gồm ô nhập, danh sách chọn, hộp kiểm và hai nút gửi, nhập lại. | [ex10](./ex10/) |
+| 10 | **Trang biểu mẫu liên hệ khách hàng (HTML5 Form)**<br>Biểu mẫu “Liên hệ với chúng tôi” gồm ô nhập, danh sách chọn, hộp kiểm và hai nút gửi, nhập lại. | [ex10](./ex10/) 
 | 11 | **Bộ sưu tập danh lam thắng cảnh Việt Nam**<br>Trang web giới thiệu 6 địa danh nổi tiếng của Việt Nam kèm ảnh minh họa và bố cục responsive. | [ex11](./ex11/) |
-## Bên trong mỗi thư mục bài
 | 12 | **Ứng dụng in lịch tờ theo Ngày – Tháng – Năm**<br>Trang web hiển thị tờ lịch theo Ngày, Tháng, Năm với ảnh nền lặp lại, lời chào theo buổi và form kiểm tra ngày hợp lệ. | [ex12](./ex12/) |
 ## Bên trong mỗi thư mục bài
 
