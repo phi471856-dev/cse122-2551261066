@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif}
+.layout{display:grid;min-height:100vh;grid-template-columns:200px 1fr 160px;grid-template-rows:auto 1fr;grid-template-areas:"banner banner banner" "menu main qc"}
+header{grid-area:banner;display:flex;align-items:center;gap:16px;padding:12px 20px;color:#fff;background:#C62828 url(../images/Nen_banner.jpg)}
+h1{font-size:22px}
+nav{grid-area:menu;background:linear-gradient(#C62828,#8E0000)}
+nav a{display:block;padding:12px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.2)}
+main{grid-area:main;padding:0 20px}
+h2{color:#C62828}
+.topics{background:#ffe08a;padding:12px;border-radius:6px}
+.box{border:1px solid #ddd;border-radius:6px;padding:6px 14px}
+.center{text-align:center}
+aside{grid-area:qc;padding:12px}
+aside img{width:100%;margin-bottom:10px}
+@media(max-width:700px){.layout{grid-template-columns:1fr;grid-template-rows:auto;grid-template-areas:"banner" "menu" "main" "qc"}}
