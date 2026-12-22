@@ -67,3 +67,11 @@ body {
   line-height: 1.5;
   color: #444;
 }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; padding: 16px; }
+  .page-header h1 { font-size: 24px; }
+}
