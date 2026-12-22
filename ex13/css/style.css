@@ -4,3 +4,4 @@ body { margin: 0; min-height: 100vh; display: flex; justify-content: center; ali
 .an { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .dongho { background: #000000; padding: 18px 24px; border-radius: 12px; display: flex; align-items: center; gap: 6px; }
 .dongho img { display: block; height: 76px; width: auto; }
+.chao { margin: 0; background: #ffffff; color: #c82333; font-size: 48px; font-weight: 500; padding: 14px 36px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); }
