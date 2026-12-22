@@ -18,3 +18,17 @@ body {
   font-size: 32px;
   font-weight: 700;
 }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: #fff;
+}
+.intro {
+  margin: 0;
+  padding: 14px 24px;
+  color: #1b5e20;
+  font-style: italic;
+  border-bottom: 1px solid #e0e6df;
+  line-height: 1.6;
+}
