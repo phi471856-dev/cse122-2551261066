@@ -121,3 +121,23 @@ input.ok {
 .tb.ok {
   color: var(--mau-ok);
 }
+
+.nhom-nhap input:focus-visible,
+.nut-dang-ky:focus-visible {
+  outline: 2px solid var(--mau-chinh);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .the-dk {
+    padding: 20px 16px;
+  }
+
+  .the-dk header h1 {
+    font-size: 20px;
+  }
+}
