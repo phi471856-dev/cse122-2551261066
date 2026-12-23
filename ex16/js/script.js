@@ -40,3 +40,18 @@ function renderTasks() {
 }
 
 renderTasks();
+
+function addTask(text) {
+  const trimmed = text.trim();
+  if (!trimmed) return;
+
+  tasks.push({ id: nextId++, text: trimmed, done: false });
+  renderTasks();
+}
+
+formEl.addEventListener("submit", (event) => {
+  event.preventDefault();
+  addTask(inputEl.value);
+  inputEl.value = "";
+  inputEl.focus();
+});
