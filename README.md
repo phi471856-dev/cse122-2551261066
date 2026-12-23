@@ -22,6 +22,8 @@ Kho mã nguồn gồm các bài tập môn CSE122 (`ex02` – `ex12`), xây dự
 | 13 | **Đồng hồ số điện tử thời gian thực (`setInterval`)**<br>Trang web hiển thị đồng hồ LED 7 thanh (`hh:mm:ss`) bằng ảnh GIF trên nền đen `#000000` kèm lời chào theo giờ hệ thống. | [ex13](./ex13/) |
 | 14 | **Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"**<br>Trang giới thiệu 6 kỳ quan thiên nhiên Việt Nam dạng lưới 3 cột x 2 hàng, dải tiêu đề xanh lá, chữ vàng và viền nhấn dưới chân ảnh. | [ex14](./ex14/) |
 | 15 | **Ứng dụng Máy tính bỏ túi đơn giản (Calculator)**<br>Mô phỏng máy tính bỏ túi thực tế sử dụng CSS Grid, phím số 0 chiếm 2 cột, màn hình hiển thị biểu thức và kết quả cỡ lớn. | [ex15](./ex15/) |
+| 16 | **Ứng dụng Quản lý danh sách việc cần làm (To-do List)**<br>Quản lý danh sách công việc bằng JavaScript: thêm mới, bật/tắt hoàn thành, xoá mục và tự động cập nhật bộ đếm việc chưa hoàn thành. | [ex16](./ex16/) |
+| 17 | **Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)**<br>Biểu mẫu đăng ký tài khoản kiểm tra dữ liệu phía trình duyệt, báo lỗi trực tiếp dưới từng ô và đổi màu viền hợp lệ/không hợp lệ. | [ex17](./ex17/) |
 ## Bên trong mỗi thư mục bài
 
 ```text
