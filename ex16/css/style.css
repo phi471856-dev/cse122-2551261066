@@ -1,1 +1,28 @@
-/* Styles for Bài 16: To-do List */
+:root {
+  color-scheme: light;
+  --mau-chinh: #6d28d9;
+  --mau-chinh-dam: #5b21b6;
+  --nen-trang: #f3f4f6;
+  --nen-ung-dung: #ffffff;
+  --chu-chinh: #1f2937;
+  --chu-phu: #6b7280;
+  --chu-xam: #9ca3af;
+  --vien-nhat: #e5e7eb;
+  --vien-dashed: #ede9fe;
+  --nen-xoa: #fde2e2;
+  --chu-xoa: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--nen-trang);
+  color: var(--chu-chinh);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  padding: 32px 16px;
+}
