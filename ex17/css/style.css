@@ -1,1 +1,28 @@
-/* Styles for Bài 17: Form Validation */
+:root {
+  color-scheme: light;
+  --nen-trang: #fff7ed;
+  --nen-form: #ffffff;
+  --vien-form: #fed7aa;
+  --mau-chinh: #c2410c;
+  --mau-chinh-dam: #9a3412;
+  --chu-chinh: #1f2937;
+  --chu-phu: #6b7280;
+  --vien-mac-dinh: #d1d5db;
+  --mau-loi: #dc2626;
+  --nen-loi: #fef2f2;
+  --mau-ok: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--nen-trang);
+  color: var(--chu-chinh);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  padding: 32px 16px;
+}
