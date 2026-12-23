@@ -37,7 +37,38 @@ function renderTasks() {
     li.append(checkbox, title, deleteBtn);
     listEl.appendChild(li);
   });
+
+  updateRemainingCount();
 }
+
+function updateRemainingCount() {
+  const remaining = tasks.filter((task) => !task.done).length;
+  footerEl.textContent = `Còn ${remaining} việc chưa hoàn thành`;
+}
+
+function toggleTask(id) {
+  tasks = tasks.map((task) =>
+    task.id === id ? { ...task, done: !task.done } : task
+  );
+  renderTasks();
+}
+
+function deleteTask(id) {
+  tasks = tasks.filter((task) => task.id !== id);
+  renderTasks();
+}
+
+listEl.addEventListener("click", (event) => {
+  const li = event.target.closest("li");
+  if (!li) return;
+
+  const id = Number(li.dataset.id);
+  if (event.target.closest(".nut-xoa")) {
+    deleteTask(id);
+  } else {
+    toggleTask(id);
+  }
+});
 
 renderTasks();
 
