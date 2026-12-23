@@ -199,3 +199,33 @@ keypadEl.addEventListener("click", (event) => {
     calculateResult();
   }
 });
+
+function backspace() {
+  if (justEvaluated) {
+    clearAll();
+    return;
+  }
+  expression = expression.slice(0, -1);
+  updateDisplay(expression === "" ? "0" : undefined);
+}
+
+document.addEventListener("keydown", (event) => {
+  const { key } = event;
+  if (/^[0-9.]$/.test(key) || ["+", "-", "*", "/", "%"].includes(key)) {
+    appendValue(key);
+  } else if (key === "(" || key === ")") {
+    if (justEvaluated) {
+      expression = "";
+      justEvaluated = false;
+    }
+    expression += key;
+    updateDisplay();
+  } else if (key === "Enter" || key === "=") {
+    event.preventDefault();
+    calculateResult();
+  } else if (key === "Backspace") {
+    backspace();
+  } else if (key === "Escape") {
+    clearAll();
+  }
+});
