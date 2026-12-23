@@ -151,3 +151,35 @@ body {
   font-size: 13px;
   color: var(--chu-phu);
 }
+
+.thanh-nhap input:focus-visible,
+.nut-them:focus-visible,
+.nut-xoa:focus-visible {
+  outline: 2px solid var(--mau-chinh);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .ung-dung header,
+  .thanh-nhap,
+  .chan-trang {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .danh-sach {
+    padding: 0 16px;
+  }
+
+  .thanh-nhap {
+    flex-direction: column;
+  }
+
+  .nut-them {
+    width: 100%;
+  }
+}
