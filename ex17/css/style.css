@@ -26,3 +26,34 @@ body {
   font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
   padding: 32px 16px;
 }
+
+.trang-chinh {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.the-dk {
+  width: min(560px, 100%);
+  background: var(--nen-form);
+  border: 1px solid var(--vien-form);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 10px 28px rgba(194, 65, 12, 0.08);
+}
+
+.the-dk header {
+  margin-bottom: 20px;
+}
+
+.the-dk header h1 {
+  color: var(--mau-chinh);
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.the-dk header p {
+  color: var(--chu-phu);
+  font-size: 13px;
+}
