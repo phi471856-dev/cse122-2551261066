@@ -67,3 +67,25 @@ function validateConfirm() {
   }
   return setFieldState(confirmEl, msgEl, true);
 }
+
+fullNameEl.addEventListener("input", validateFullName);
+emailEl.addEventListener("input", validateEmail);
+passwordEl.addEventListener("input", () => {
+  validatePassword();
+  if (confirmEl.value !== "") {
+    validateConfirm();
+  }
+});
+confirmEl.addEventListener("input", validateConfirm);
+
+formEl.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const isNameOk = validateFullName();
+  const isEmailOk = validateEmail();
+  const isPasswordOk = validatePassword();
+  const isConfirmOk = validateConfirm();
+
+  if (isNameOk && isEmailOk && isPasswordOk && isConfirmOk) {
+    alert("Đăng ký tài khoản thành công!");
+  }
+});
