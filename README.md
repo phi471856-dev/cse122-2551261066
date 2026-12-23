@@ -20,6 +20,8 @@ Kho mã nguồn gồm các bài tập môn CSE122 (`ex02` – `ex12`), xây dự
 | 11 | **Bộ sưu tập danh lam thắng cảnh Việt Nam**<br>Trang web giới thiệu 6 địa danh nổi tiếng của Việt Nam kèm ảnh minh họa và bố cục responsive. | [ex11](./ex11/) |
 | 12 | **Ứng dụng in lịch tờ theo Ngày – Tháng – Năm**<br>Trang web hiển thị tờ lịch theo Ngày, Tháng, Năm với ảnh nền lặp lại, lời chào theo buổi và form kiểm tra ngày hợp lệ. | [ex12](./ex12/) |
 | 13 | **Đồng hồ số điện tử thời gian thực (`setInterval`)**<br>Trang web hiển thị đồng hồ LED 7 thanh (`hh:mm:ss`) bằng ảnh GIF trên nền đen `#000000` kèm lời chào theo giờ hệ thống. | [ex13](./ex13/) |
+| 14 | **Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"**<br>Trang giới thiệu 6 kỳ quan thiên nhiên Việt Nam dạng lưới 3 cột x 2 hàng, dải tiêu đề xanh lá, chữ vàng và viền nhấn dưới chân ảnh. | [ex14](./ex14/) |
+| 15 | **Ứng dụng Máy tính bỏ túi đơn giản (Calculator)**<br>Mô phỏng máy tính bỏ túi thực tế sử dụng CSS Grid, phím số 0 chiếm 2 cột, màn hình hiển thị biểu thức và kết quả cỡ lớn. | [ex15](./ex15/) |
 ## Bên trong mỗi thư mục bài
 
 ```text
