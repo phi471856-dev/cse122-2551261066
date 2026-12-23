@@ -57,3 +57,43 @@ body {
   color: var(--chu-phu);
   font-size: 13px;
 }
+
+.nhom-nhap {
+  margin-bottom: 16px;
+}
+
+.nhom-nhap label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.nhom-nhap input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid var(--vien-mac-dinh);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--chu-chinh);
+  background: var(--nen-form);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nut-dang-ky {
+  width: 100%;
+  background: var(--mau-chinh);
+  color: var(--nen-form);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background-color 0.15s ease;
+}
+
+.nut-dang-ky:hover {
+  background: var(--mau-chinh-dam);
+}
