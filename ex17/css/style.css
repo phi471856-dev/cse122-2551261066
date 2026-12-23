@@ -97,3 +97,27 @@ body {
 .nut-dang-ky:hover {
   background: var(--mau-chinh-dam);
 }
+
+input.loi {
+  border: 2px solid var(--mau-loi);
+  background: var(--nen-loi);
+}
+
+input.ok {
+  border: 2px solid var(--mau-ok);
+  background: var(--nen-form);
+}
+
+.tb {
+  font-size: 13px;
+  min-height: 18px;
+  margin-top: 5px;
+}
+
+.tb.loi {
+  color: var(--mau-loi);
+}
+
+.tb.ok {
+  color: var(--mau-ok);
+}
