@@ -49,3 +49,48 @@ body {
   line-height: 1.2;
   word-break: break-all;
 }
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #f8fafc;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.08s ease;
+}
+
+.btn:hover {
+  filter: brightness(1.12);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-number {
+  background: #25313f;
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+.btn-operator {
+  background: #0d6efd;
+}
+
+.btn-clear {
+  background: #dc2626;
+}
+
+.btn-equal {
+  background: #16a34a;
+}
