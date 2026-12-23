@@ -90,3 +90,64 @@ body {
 .nut-them:hover {
   background: var(--mau-chinh-dam);
 }
+
+.danh-sach {
+  list-style: none;
+  padding: 0 24px;
+}
+
+.danh-sach li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--vien-dashed);
+  cursor: pointer;
+}
+
+.o-kiem {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--mau-chinh);
+  border-radius: 5px;
+  flex-shrink: 0;
+  display: inline-block;
+  transition: background 0.15s ease;
+}
+
+.ten-viec {
+  flex: 1;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.danh-sach li.done .o-kiem {
+  background: var(--mau-chinh);
+}
+
+.danh-sach li.done .ten-viec {
+  text-decoration: line-through;
+  color: var(--chu-xam);
+}
+
+.nut-xoa {
+  background: var(--nen-xoa);
+  color: var(--chu-xoa);
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.nut-xoa:hover {
+  filter: brightness(0.95);
+}
+
+.chan-trang {
+  padding: 14px 24px;
+  font-size: 13px;
+  color: var(--chu-phu);
+}
