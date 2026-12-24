@@ -15,3 +15,27 @@
   margin: 0;
   padding: 0;
 }
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.65;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  padding: 2rem 1rem;
+}
+
+.landmark-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.landmark-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+  background-color: var(--color-card);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
