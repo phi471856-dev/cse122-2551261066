@@ -25,3 +25,19 @@ body {
   display: flex;
   justify-content: center;
 }
+
+.khung-bai {
+  width: min(880px, 100%);
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-trai img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
