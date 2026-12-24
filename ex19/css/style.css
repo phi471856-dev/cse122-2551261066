@@ -1,1 +1,25 @@
-/* ex19 */
+:root {
+  --color-title: #c9a227;
+  --color-border: #e07b00;
+  --color-text: #222222;
+  --color-highlight: #b45309;
+  --color-bg: #fffdf8;
+  --color-card: #ffffff;
+  --radius: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.65;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  padding: 2rem 1rem;
+}
