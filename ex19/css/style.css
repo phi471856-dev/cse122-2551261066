@@ -1,1 +1,27 @@
-/* Styles for Bài 19: Mũi Né */
+:root {
+  color-scheme: light;
+  --mau-vang-dong: #c9a227;
+  --mau-cam-vien: #e07b00;
+  --mau-tu-khoa: #c2410c;
+  --nen-trang: #fffdf9;
+  --chu-chinh: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--nen-trang);
+  color: var(--chu-chinh);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.7;
+  padding: 32px 16px;
+}
+
+.trang-chinh {
+  display: flex;
+  justify-content: center;
+}
