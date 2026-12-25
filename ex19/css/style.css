@@ -68,3 +68,23 @@ body {
   color: var(--mau-tu-khoa);
   font-weight: 700;
 }
+
+@media (max-width: 720px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .khung-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai img {
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .cot-phai header h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+}
