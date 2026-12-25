@@ -46,3 +46,23 @@ body {
   font-size: 0.6em;
   font-weight: 400;
 }
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+
+.noi-dung p + p {
+  margin-top: 14px;
+}
+
+.hinh-anh img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
