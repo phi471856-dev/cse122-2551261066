@@ -145,3 +145,31 @@ body {
   display: block;
 }
 
+/* Responsive: gộp về 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+  .portal {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .banner {
+    padding: 14px 16px;
+  }
+
+  .banner-title {
+    font-size: 1.25rem;
+  }
+
+  .main-content {
+    padding: 18px 16px;
+  }
+
+  .qc {
+    padding: 16px;
+  }
+}
