@@ -122,3 +122,26 @@ body {
   font-size: 0.98rem;
 }
 
+/* 4. Vùng quảng cáo bên phải */
+.qc {
+  grid-area: qc;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background-color: #ffffff;
+}
+
+.ad-card {
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+  padding: 4px;
+  background-color: #fafafa;
+}
+
+.ad-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
