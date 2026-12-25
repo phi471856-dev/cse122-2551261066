@@ -74,3 +74,19 @@ body {
   color: var(--color-highlight);
   font-weight: 600;
 }
+
+@media (max-width: 768px) {
+  .landmark-card {
+    grid-template-columns: 1fr;
+  }
+
+  .landmark-image img {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .landmark-title {
+    font-size: 24px;
+    text-align: center;
+  }
+}
