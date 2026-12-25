@@ -103,3 +103,22 @@ body {
   color: #222222;
 }
 
+.exercise-box {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 24px;
+  background-color: #ffffff;
+}
+
+.exercise-prompt {
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+  color: #222222;
+}
+
+.exercise-result {
+  text-align: center;
+  line-height: 1.65;
+  font-size: 0.98rem;
+}
+
