@@ -48,3 +48,13 @@ body {
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
   object-fit: cover;
 }
+
+.landmark-title {
+  color: var(--color-title);
+  font-size: 28px;
+  line-height: 1.25;
+  margin-bottom: 16px;
+  text-shadow:
+    1px 1px 0 rgba(120, 90, 10, 0.35),
+    2px 3px 6px rgba(0, 0, 0, 0.2);
+}
