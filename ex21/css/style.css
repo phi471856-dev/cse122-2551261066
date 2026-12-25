@@ -21,3 +21,29 @@ body {
   min-height: 100vh;
 }
 
+/* 1. Vùng Banner trên cùng */
+.banner {
+  grid-area: banner;
+  background-color: #C62828;
+  background-image: linear-gradient(rgba(198, 40, 40, 0.85), rgba(198, 40, 40, 0.85)), url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+}
+
+.banner-logo {
+  max-height: 48px;
+  width: auto;
+  display: block;
+}
+
+.banner-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
