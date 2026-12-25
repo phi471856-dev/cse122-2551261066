@@ -47,3 +47,32 @@ body {
   font-weight: 700;
 }
 
+/* 2. Vùng Menu dọc bên trái */
+.menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+  color: #ffffff;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.menu-list a {
+  display: block;
+  padding: 14px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  transition: background-color 0.2s ease;
+}
+
+.menu-list a:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
