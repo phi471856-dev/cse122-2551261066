@@ -63,3 +63,8 @@ body {
 .khung-noi-dung p + p {
   margin-top: 12px;
 }
+
+.tu-khoa {
+  color: var(--mau-tu-khoa);
+  font-weight: 700;
+}
