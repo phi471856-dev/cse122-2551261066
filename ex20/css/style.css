@@ -14,3 +14,4 @@ main { width: 100%; max-width: 640px; text-align: center; }
 .thanh-nut button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 #photo { transition: filter .4s, transform .4s, opacity .4s; }
 #photo.gray { filter: grayscale(1); }
+#photo.xray { filter: grayscale(1) invert(1) contrast(1.5) brightness(1.1); }
