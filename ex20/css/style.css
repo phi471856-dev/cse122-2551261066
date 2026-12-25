@@ -23,3 +23,7 @@ main { width: 100%; max-width: 640px; text-align: center; }
 #photo.bold-shadow { filter: drop-shadow(12px 12px 0 #000); }
 #photo.dropshadow { filter: drop-shadow(10px 10px 8px #0d6efd); }
 #photo.blur { filter: blur(4px); }
+#photo.mask {
+  -webkit-mask-image: radial-gradient(circle, #000 35%, transparent 70%);
+  mask-image: radial-gradient(circle, #000 35%, transparent 70%);
+}
