@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  min-height: 100vh;
+}
+
+.portal {
+  display: grid;
+  grid-template-columns: 200px 1fr 220px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  min-height: 100vh;
+}
+
+/* 1. Vùng Banner trên cùng */
+.banner {
+  grid-area: banner;
+  background-color: #C62828;
+  background-image: linear-gradient(rgba(198, 40, 40, 0.85), rgba(198, 40, 40, 0.85)), url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+}
+
+.banner-logo {
+  max-height: 48px;
+  width: auto;
+  display: block;
+}
+
+.banner-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* 2. Vùng Menu dọc bên trái */
+.menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+  color: #ffffff;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.menu-list a {
+  display: block;
+  padding: 14px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  transition: background-color 0.2s ease;
+}
+
+.menu-list a:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* 3. Vùng nội dung chính */
+.main-content {
+  grid-area: main;
+  padding: 24px 28px;
+  background-color: #ffffff;
+}
+
+.main-title {
+  color: #B71C1C;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.topic-bar {
+  background-color: #FFE082;
+  border-radius: 6px;
+  padding: 12px 18px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  font-size: 0.95rem;
+  color: #222222;
+}
+
+.exercise-box {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 24px;
+  background-color: #ffffff;
+}
+
+.exercise-prompt {
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+  color: #222222;
+}
+
+.exercise-result {
+  text-align: center;
+  line-height: 1.65;
+  font-size: 0.98rem;
+}
+
+/* 4. Vùng quảng cáo bên phải */
+.qc {
+  grid-area: qc;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background-color: #ffffff;
+}
+
+.ad-card {
+  border: 1px solid #eeeeee;
+  border-radius: 4px;
+  padding: 4px;
+  background-color: #fafafa;
+}
+
+.ad-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsive: gộp về 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+  .portal {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .banner {
+    padding: 14px 16px;
+  }
+
+  .banner-title {
+    font-size: 1.25rem;
+  }
+
+  .main-content {
+    padding: 18px 16px;
+  }
+
+  .qc {
+    padding: 16px;
+  }
+}
