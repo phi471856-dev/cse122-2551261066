@@ -52,3 +52,14 @@ body {
   font-weight: 700;
   text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.9), 2px 3px 6px rgba(0, 0, 0, 0.2);
 }
+
+.khung-noi-dung {
+  border: 2px dashed var(--mau-cam-vien);
+  border-radius: 8px;
+  padding: 18px 22px;
+  background: #ffffff;
+}
+
+.khung-noi-dung p + p {
+  margin-top: 12px;
+}
