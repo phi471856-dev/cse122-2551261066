@@ -18,3 +18,5 @@ main { width: 100%; max-width: 640px; text-align: center; }
 #photo.invert { filter: invert(1); }
 #photo.fliph { transform: scaleX(-1); }
 #photo.flipv { transform: scaleY(-1); }
+#photo.glow { filter: drop-shadow(0 0 8px #ffd54f) drop-shadow(0 0 20px #ff9800); }
+#photo.shadow { filter: drop-shadow(6px 6px 4px rgba(0, 0, 0, .8)); }
