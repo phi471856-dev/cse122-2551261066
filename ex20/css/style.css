@@ -16,3 +16,5 @@ main { width: 100%; max-width: 640px; text-align: center; }
 #photo.gray { filter: grayscale(1); }
 #photo.xray { filter: grayscale(1) invert(1) contrast(1.5) brightness(1.1); }
 #photo.invert { filter: invert(1); }
+#photo.fliph { transform: scaleX(-1); }
+#photo.flipv { transform: scaleY(-1); }
