@@ -101,3 +101,17 @@ body {
 .huong-vi li {
   margin-bottom: 4px;
 }
+
+@media (max-width: 640px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .huong-vi ul {
+    columns: 1;
+  }
+}
