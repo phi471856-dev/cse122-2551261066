@@ -58,3 +58,14 @@ body {
     1px 1px 0 rgba(120, 90, 10, 0.35),
     2px 3px 6px rgba(0, 0, 0, 0.2);
 }
+
+.description-box {
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  background-color: #fffaf0;
+}
+
+.description-box p + p {
+  margin-top: 12px;
+}
