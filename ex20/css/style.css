@@ -12,3 +12,5 @@ main { width: 100%; max-width: 640px; text-align: center; }
 .thanh-nut button { padding: 8px 14px; border: 1px solid #343d44; border-radius: 6px; background: #1c2226; color: #dee2e6; cursor: pointer; }
 .thanh-nut button[aria-pressed="true"] { background: #0d6efd; border-color: #0d6efd; color: #fff; }
 .thanh-nut button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+#photo { transition: filter .4s, transform .4s, opacity .4s; }
+#photo.gray { filter: grayscale(1); }

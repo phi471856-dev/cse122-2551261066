@@ -9,11 +9,11 @@
 <body>
   <main>
     <figure class="khung-anh">
-      <img id="photo" src="images/rose.gif" alt="Hoa hồng">
+      <img id="photo" class="gray" src="images/rose.gif" alt="Hoa hồng">
       <figcaption>Special For You</figcaption>
     </figure>
     <div class="thanh-nut">
-      <button type="button" data-effect="gray" aria-pressed="false">Gray</button>
+      <button type="button" data-effect="gray" aria-pressed="true">Gray</button>
       <button type="button" data-effect="xray" aria-pressed="false">Xray</button>
       <button type="button" data-effect="invert" aria-pressed="false">Invert</button>
       <button type="button" data-effect="fliph" aria-pressed="false">FlipH</button>
@@ -29,6 +29,16 @@
     </div>
   </main>
 <!--svg-->
-<!--script-->
+  <script>
+    const photo = document.getElementById('photo');
+    const buttons = document.querySelectorAll('.thanh-nut button');
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => {
+        buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+        photo.className = button.dataset.effect;
+      });
+    });
+  </script>
 </body>
 </html>
