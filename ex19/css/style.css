@@ -69,3 +69,8 @@ body {
 .description-box p + p {
   margin-top: 12px;
 }
+
+.highlight {
+  color: var(--color-highlight);
+  font-weight: 600;
+}
