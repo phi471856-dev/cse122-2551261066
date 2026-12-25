@@ -22,3 +22,4 @@ main { width: 100%; max-width: 640px; text-align: center; }
 #photo.shadow { filter: drop-shadow(6px 6px 4px rgba(0, 0, 0, .8)); }
 #photo.bold-shadow { filter: drop-shadow(12px 12px 0 #000); }
 #photo.dropshadow { filter: drop-shadow(10px 10px 8px #0d6efd); }
+#photo.blur { filter: blur(4px); }
