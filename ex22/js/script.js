@@ -10,3 +10,9 @@ function capNhatTrangThai() {
     : "Đây là giao diện ở chế độ SÁNG (đang bật).";
 }
 
+nutGat.addEventListener("click", () => {
+  document.body.classList.toggle("toi");
+  capNhatTrangThai();
+});
+
+capNhatTrangThai();
