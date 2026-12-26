@@ -34,3 +34,9 @@ body {
   color: #64748b;
 }
 
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
