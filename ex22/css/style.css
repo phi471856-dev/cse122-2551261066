@@ -48,3 +48,21 @@ body {
   letter-spacing: -0.02em;
 }
 
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--nhan);
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease;
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 3px;
+}
+
