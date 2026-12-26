@@ -14,3 +14,18 @@ body.toi {
   --the: #1e293b;
 }
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--nen);
+  color: var(--chu);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: 24px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
