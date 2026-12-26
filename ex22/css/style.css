@@ -66,3 +66,18 @@ body {
   outline-offset: 3px;
 }
 
+.cham-tron {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+body.toi .cham-tron {
+  transform: translateX(32px);
+}
+
