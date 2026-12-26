@@ -61,3 +61,27 @@ body {
   transform: scale(1.12);
 }
 
+.lop-phu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 36px 14px 12px;
+  color: #ffffff;
+  font-size: 0.98rem;
+  font-weight: 600;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0));
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
