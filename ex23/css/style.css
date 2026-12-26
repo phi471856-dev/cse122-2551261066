@@ -40,3 +40,12 @@ body {
   gap: 18px;
 }
 
+.o-anh {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+  background-color: #0f172a;
+  cursor: pointer;
+}
+
