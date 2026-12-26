@@ -29,3 +29,22 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+.khung-chinh {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.tieu-de {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
