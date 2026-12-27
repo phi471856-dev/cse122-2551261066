@@ -11,3 +11,12 @@ body.bg-1 {
   color: #0f172a !important;
 }
 
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
+
+.tab-content.bg-body {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
