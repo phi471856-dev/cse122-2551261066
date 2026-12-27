@@ -15,3 +15,9 @@ body.bg-1 {
   --bs-progress-height: 6px;
 }
 
+.card,
+.card-header.bg-white,
+.list-group-item {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
