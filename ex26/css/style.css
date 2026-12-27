@@ -7,3 +7,9 @@ body.bg-1 {
   color: #0f172a !important;
 }
 
+.club-card {
+  max-width: 720px;
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
