@@ -37,3 +37,11 @@ ex29/
 └── README.md
 ```
 
+## Cách chạy
+
+1. Mở `ex29/index.html` bằng trình duyệt (hoặc VS Code Live Server).
+
+## Tác giả
+
+**Nguyễn Tuấn Phi**
+- Email: phi471856@gmail.com
