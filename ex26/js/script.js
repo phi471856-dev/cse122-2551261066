@@ -9,4 +9,12 @@ frmClb.addEventListener("submit", (e) => {
     return;
   }
 
+  const hoTen = document.getElementById("hoTen").value.trim();
+  const maSv = document.getElementById("maSv").value.trim();
+  const lop = document.getElementById("lop").value;
+  const knChecked = frmClb.querySelector('input[name="kn"]:checked');
+  const kyNang = knChecked ? knChecked.value : "";
+
+  ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+  ketQua.classList.remove("d-none");
 });
