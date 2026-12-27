@@ -16,3 +16,19 @@ body.bg-1 {
   color: #0f172a !important;
 }
 
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+
+.accordion,
+.accordion-item,
+.accordion-body {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+.dialog {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
