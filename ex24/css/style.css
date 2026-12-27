@@ -146,3 +146,13 @@ body {
   background-color: #4338ca;
 }
 
+@media (max-width: 768px) {
+  .bang-gia {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+}
