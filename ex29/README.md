@@ -21,3 +21,19 @@ Giao diện gồm:
 - `.badge`, `.badge-lg`, `.theme-primary`, `.theme-success`, `.theme-warning`
 - `.pagination` kết hợp JavaScript module chuyển trang `.active`
 
+## Ảnh chụp minh họa
+
+<img width="800" alt="Ảnh chụp bài 29" src="images/screenshot.png" />
+
+## Cấu trúc
+
+```text
+ex29/
+├── index.html
+├── css/
+│   └── style.css
+├── images/
+│   └── screenshot.png
+└── README.md
+```
+
