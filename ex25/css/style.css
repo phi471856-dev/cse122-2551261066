@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light;
+}
+
+body.bg-1 {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.p-7.bg-white {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
