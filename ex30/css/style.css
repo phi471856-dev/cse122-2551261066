@@ -11,3 +11,7 @@ body.bg-1 {
   width: 230px;
 }
 
+.progress {
+  --bs-progress-height: 6px;
+}
+
