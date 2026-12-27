@@ -1,0 +1,13 @@
+:root {
+  color-scheme: light;
+}
+
+.ex28-container {
+  max-width: 900px;
+}
+
+body.bg-1 {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
