@@ -13,3 +13,9 @@ body.bg-1 {
   color: #0f172a !important;
 }
 
+.club-card .form-control,
+.club-card textarea.form-control,
+.club-card select.form-control {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
