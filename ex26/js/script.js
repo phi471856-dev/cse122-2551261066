@@ -18,3 +18,8 @@ frmClb.addEventListener("submit", (e) => {
   ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
   ketQua.classList.remove("d-none");
 });
+
+frmClb.addEventListener("reset", () => {
+  ketQua.textContent = "";
+  ketQua.classList.add("d-none");
+});
